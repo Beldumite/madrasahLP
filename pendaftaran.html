@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="[ISI: deskripsi singkat pendaftaran RA dan MDT]">
+  <title>Pendaftaran | [ISI: Nama Yayasan]</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            yayasan: { 50:'#f0f9f4',100:'#dcf1e5',200:'#bbe3cd',300:'#8dcfaf',400:'#55b68c',500:'#2f9a70',600:'#1e7b59',700:'#196248',800:'#17503c',900:'#134232',950:'#0d2e22' },
+            kuning: { 50:'#fffbeb',100:'#fef3c7',200:'#fde68a',300:'#fcd34d',400:'#fbbf24',500:'#eab308',600:'#ca8a04',700:'#a16207' },
+            mdt: { 50:'#f0fdfa',100:'#ccfbf1',200:'#99f6e4',300:'#5eead4',400:'#2dd4bf',500:'#14b8a6',600:'#0d9488',700:'#0f766e',800:'#115e59' },
+            krem: '#fffdf7',
+            tinta: '#1c352b'
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            arab: ['Amiri', 'serif']
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { background-color: #fffdf7; color: #1c352b; font-family: "Plus Jakarta Sans", system-ui, sans-serif; }
+    .pola-islam { background-image: radial-gradient(rgba(30, 123, 89, 0.11) 1px, transparent 1px); background-size: 22px 22px; }
+    .img-placeholder {
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      gap: 0.4rem; text-align: center; padding: 1rem;
+      background: linear-gradient(135deg, #f0f9f4, #fffbeb);
+      border: 2px dashed #8dcfaf; color: #196248;
+    }
+    .img-placeholder::before {
+      content: ""; width: 34px; height: 34px; opacity: 0.6;
+      background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%23196248' stroke-width='1.5'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' d='M2.25 15.75l5.159-5.159a2.25 2.25 0 013.182 0l5.159 5.159m-1.5-1.5l1.409-1.409a2.25 2.25 0 013.182 0l2.909 2.909m-18 3.75h16.5a1.5 1.5 0 001.5-1.5V6a1.5 1.5 0 00-1.5-1.5H3.75A1.5 1.5 0 002.25 6v12a1.5 1.5 0 001.5 1.5zm10.5-11.25h.008v.008h-.008V8.25zm.375 0a.375.375 0 11-.75 0 .375.375 0 01.75 0z'/%3E%3C/svg%3E") center/contain no-repeat;
+    }
+    .img-placeholder span { font-size: 0.8rem; font-weight: 600; line-height: 1.4; }
+  </style>
+</head>
+<body class="antialiased">
+  <div id="site-header"></div>
+
+  <main>
+    <!-- Judul halaman -->
+    <section class="pola-islam border-b border-yayasan-100 bg-yayasan-50/70">
+      <div class="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16">
+        <p class="text-xs font-bold uppercase tracking-[0.2em] text-yayasan-600">Pendaftaran</p>
+        <h1 class="mt-3 text-3xl font-extrabold tracking-tight text-yayasan-900 sm:text-4xl">Cara Mendaftar</h1>
+        <p class="mt-3 max-w-2xl text-sm leading-relaxed text-tinta/75 sm:text-base">
+          Pilih unit yang diinginkan: <span data-teks="ra">[ISI: Nama RA]</span> atau
+          <span data-teks="mdt">[ISI: Nama MDT]</span>.
+          [ISI: keterangan jadwal pembukaan pendaftaran]
+        </p>
+        <div class="mt-6 flex flex-wrap gap-3">
+          <a href="#ra" class="rounded-xl bg-kuning-400 px-5 py-2.5 text-sm font-bold text-yayasan-900 transition hover:bg-kuning-500">Pendaftaran RA</a>
+          <a href="#mdt" class="rounded-xl bg-mdt-600 px-5 py-2.5 text-sm font-bold text-white transition hover:bg-mdt-700">Pendaftaran MDT</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pendaftaran RA (aksen kuning) -->
+    <section id="ra" class="mx-auto max-w-6xl scroll-mt-28 px-4 py-16 sm:px-6">
+      <div class="rounded-3xl border-2 border-kuning-200 bg-white p-6 shadow-sm sm:p-10">
+        <span class="inline-block rounded-full bg-kuning-100 px-3 py-1 text-xs font-bold uppercase tracking-wider text-kuning-700">Unit RA</span>
+        <h2 class="mt-3 text-2xl font-extrabold text-yayasan-900 sm:text-3xl" data-teks="ra">[ISI: Nama RA]</h2>
+        <p class="mt-2 text-sm text-tinta/75">[ISI: keterangan singkat pendaftaran RA]</p>
+
+        <div class="mt-8 grid gap-8 lg:grid-cols-2">
+          <!-- Persyaratan -->
+          <div class="rounded-2xl bg-kuning-50/70 p-5 sm:p-6">
+            <h3 class="text-base font-extrabold text-yayasan-900">Persyaratan RA</h3>
+            <ul class="mt-4 space-y-2.5 text-sm text-tinta/80">
+              <li class="flex gap-2"><span class="font-bold text-kuning-600" aria-hidden="true">&#10003;</span> [ISI: persyaratan RA 1]</li>
+              <li class="flex gap-2"><span class="font-bold text-kuning-600" aria-hidden="true">&#10003;</span> [ISI: persyaratan RA 2]</li>
+              <li class="flex gap-2"><span class="font-bold text-kuning-600" aria-hidden="true">&#10003;</span> [ISI: persyaratan RA 3]</li>
+              <li class="flex gap-2"><span class="font-bold text-kuning-600" aria-hidden="true">&#10003;</span> [ISI: persyaratan RA 4]</li>
+            </ul>
+          </div>
+
+          <!-- Langkah -->
+          <div class="rounded-2xl bg-kuning-50/70 p-5 sm:p-6">
+            <h3 class="text-base font-extrabold text-yayasan-900">Langkah Pendaftaran RA</h3>
+            <ol class="mt-4 list-decimal space-y-2.5 pl-5 text-sm text-tinta/80">
+              <li>[ISI: langkah pendaftaran RA 1]</li>
+              <li>[ISI: langkah pendaftaran RA 2]</li>
+              <li>[ISI: langkah pendaftaran RA 3]</li>
+              <li>[ISI: langkah pendaftaran RA 4]</li>
+            </ol>
+          </div>
+        </div>
+
+        <!-- Biaya -->
+        <div class="mt-6 rounded-2xl border border-kuning-200 p-5 sm:p-6">
+          <h3 class="text-base font-extrabold text-yayasan-900">Biaya RA</h3>
+          <dl class="mt-4 divide-y divide-kuning-100 text-sm">
+            <div class="flex flex-wrap justify-between gap-2 py-2.5"><dt class="text-tinta/75">Biaya pendaftaran</dt><dd class="font-bold text-yayasan-900">[ISI: biaya pendaftaran RA]</dd></div>
+            <div class="flex flex-wrap justify-between gap-2 py-2.5"><dt class="text-tinta/75">Biaya bulanan</dt><dd class="font-bold text-yayasan-900">[ISI: biaya bulanan RA]</dd></div>
+            <div class="flex flex-wrap justify-between gap-2 py-2.5"><dt class="text-tinta/75">Biaya lainnya</dt><dd class="font-bold text-yayasan-900">[ISI: biaya lainnya RA]</dd></div>
+          </dl>
+          <p class="mt-3 text-xs text-tinta/60">[ISI: keterangan tambahan mengenai biaya RA]</p>
+        </div>
+
+        <div class="mt-6 flex flex-wrap gap-3">
+          <a href="#" data-wa data-pesan="Assalamu'alaikum, saya ingin bertanya tentang pendaftaran RA." class="inline-flex items-center justify-center rounded-xl bg-kuning-400 px-6 py-3 text-sm font-bold text-yayasan-900 transition hover:bg-kuning-500">Tanya Pendaftaran RA via WhatsApp</a>
+          <a href="ra.html" class="inline-flex items-center justify-center rounded-xl border border-kuning-300 bg-white px-6 py-3 text-sm font-bold text-yayasan-800 transition hover:bg-kuning-50">Lihat Program RA</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pendaftaran MDT (aksen hijau kebiruan) -->
+    <section id="mdt" class="scroll-mt-28 bg-mdt-50/60 py-16 sm:py-20">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="rounded-3xl border-2 border-mdt-200 bg-white p-6 shadow-sm sm:p-10">
+          <span class="inline-block rounded-full bg-mdt-100 px-3 py-1 text-xs font-bold uppercase tracking-wider text-mdt-800">Unit MDT</span>
+          <h2 class="mt-3 text-2xl font-extrabold text-yayasan-900 sm:text-3xl" data-teks="mdt">[ISI: Nama MDT]</h2>
+          <p class="mt-2 text-sm text-tinta/75">[ISI: keterangan singkat pendaftaran MDT]</p>
+
+          <div class="mt-8 grid gap-8 lg:grid-cols-2">
+            <!-- Persyaratan -->
+            <div class="rounded-2xl bg-mdt-50/70 p-5 sm:p-6">
+              <h3 class="text-base font-extrabold text-yayasan-900">Persyaratan MDT</h3>
+              <ul class="mt-4 space-y-2.5 text-sm text-tinta/80">
+                <li class="flex gap-2"><span class="font-bold text-mdt-600" aria-hidden="true">&#10003;</span> [ISI: persyaratan MDT 1]</li>
+                <li class="flex gap-2"><span class="font-bold text-mdt-600" aria-hidden="true">&#10003;</span> [ISI: persyaratan MDT 2]</li>
+                <li class="flex gap-2"><span class="font-bold text-mdt-600" aria-hidden="true">&#10003;</span> [ISI: persyaratan MDT 3]</li>
+                <li class="flex gap-2"><span class="font-bold text-mdt-600" aria-hidden="true">&#10003;</span> [ISI: persyaratan MDT 4]</li>
+              </ul>
+            </div>
+
+            <!-- Langkah -->
+            <div class="rounded-2xl bg-mdt-50/70 p-5 sm:p-6">
+              <h3 class="text-base font-extrabold text-yayasan-900">Langkah Pendaftaran MDT</h3>
+              <ol class="mt-4 list-decimal space-y-2.5 pl-5 text-sm text-tinta/80">
+                <li>[ISI: langkah pendaftaran MDT 1]</li>
+                <li>[ISI: langkah pendaftaran MDT 2]</li>
+                <li>[ISI: langkah pendaftaran MDT 3]</li>
+                <li>[ISI: langkah pendaftaran MDT 4]</li>
+              </ol>
+            </div>
+          </div>
+
+          <!-- Biaya -->
+          <div class="mt-6 rounded-2xl border border-mdt-200 p-5 sm:p-6">
+            <h3 class="text-base font-extrabold text-yayasan-900">Biaya MDT</h3>
+            <dl class="mt-4 divide-y divide-mdt-100 text-sm">
+              <div class="flex flex-wrap justify-between gap-2 py-2.5"><dt class="text-tinta/75">Biaya pendaftaran</dt><dd class="font-bold text-yayasan-900">[ISI: biaya pendaftaran MDT]</dd></div>
+              <div class="flex flex-wrap justify-between gap-2 py-2.5"><dt class="text-tinta/75">Biaya bulanan</dt><dd class="font-bold text-yayasan-900">[ISI: biaya bulanan MDT]</dd></div>
+              <div class="flex flex-wrap justify-between gap-2 py-2.5"><dt class="text-tinta/75">Biaya lainnya</dt><dd class="font-bold text-yayasan-900">[ISI: biaya lainnya MDT]</dd></div>
+            </dl>
+            <p class="mt-3 text-xs text-tinta/60">[ISI: keterangan tambahan mengenai biaya MDT]</p>
+          </div>
+
+          <div class="mt-6 flex flex-wrap gap-3">
+            <a href="#" data-wa data-pesan="Assalamu'alaikum, saya ingin bertanya tentang pendaftaran MDT." class="inline-flex items-center justify-center rounded-xl bg-mdt-600 px-6 py-3 text-sm font-bold text-white transition hover:bg-mdt-700">Tanya Pendaftaran MDT via WhatsApp</a>
+            <a href="mdt.html" class="inline-flex items-center justify-center rounded-xl border border-mdt-300 bg-white px-6 py-3 text-sm font-bold text-yayasan-800 transition hover:bg-mdt-50">Lihat Program MDT</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bantuan -->
+    <section class="mx-auto max-w-6xl px-4 py-16 sm:px-6">
+      <div class="rounded-3xl bg-yayasan-800 p-7 text-center text-white sm:p-10">
+        <h2 class="text-xl font-extrabold sm:text-2xl">Butuh Bantuan?</h2>
+        <p class="mx-auto mt-2 max-w-xl text-sm text-yayasan-100">
+          [ISI: keterangan tempat pendaftaran atau kontak panitia]
+        </p>
+        <a href="#" data-wa data-pesan="Assalamu'alaikum, saya ingin bertanya tentang pendaftaran." class="mt-6 inline-flex items-center justify-center rounded-xl bg-kuning-400 px-6 py-3 text-sm font-bold text-yayasan-900 transition hover:bg-kuning-500">Hubungi Panitia via WhatsApp</a>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="js/layout.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

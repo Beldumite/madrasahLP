@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="[ISI: deskripsi singkat yayasan]">
+  <title>Tentang Yayasan | [ISI: Nama Yayasan]</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            yayasan: { 50:'#f0f9f4',100:'#dcf1e5',200:'#bbe3cd',300:'#8dcfaf',400:'#55b68c',500:'#2f9a70',600:'#1e7b59',700:'#196248',800:'#17503c',900:'#134232',950:'#0d2e22' },
+            kuning: { 50:'#fffbeb',100:'#fef3c7',200:'#fde68a',300:'#fcd34d',400:'#fbbf24',500:'#eab308',600:'#ca8a04',700:'#a16207' },
+            mdt: { 50:'#f0fdfa',100:'#ccfbf1',200:'#99f6e4',300:'#5eead4',400:'#2dd4bf',500:'#14b8a6',600:'#0d9488',700:'#0f766e',800:'#115e59' },
+            krem: '#fffdf7',
+            tinta: '#1c352b'
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            arab: ['Amiri', 'serif']
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { background-color: #fffdf7; color: #1c352b; font-family: "Plus Jakarta Sans", system-ui, sans-serif; }
+    .pola-islam { background-image: radial-gradient(rgba(30, 123, 89, 0.11) 1px, transparent 1px); background-size: 22px 22px; }
+    .img-placeholder {
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      gap: 0.4rem; text-align: center; padding: 1rem;
+      background: linear-gradient(135deg, #f0f9f4, #fffbeb);
+      border: 2px dashed #8dcfaf; color: #196248;
+    }
+    .img-placeholder::before {
+      content: ""; width: 34px; height: 34px; opacity: 0.6;
+      background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%23196248' stroke-width='1.5'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' d='M2.25 15.75l5.159-5.159a2.25 2.25 0 013.182 0l5.159 5.159m-1.5-1.5l1.409-1.409a2.25 2.25 0 013.182 0l2.909 2.909m-18 3.75h16.5a1.5 1.5 0 001.5-1.5V6a1.5 1.5 0 00-1.5-1.5H3.75A1.5 1.5 0 002.25 6v12a1.5 1.5 0 001.5 1.5zm10.5-11.25h.008v.008h-.008V8.25zm.375 0a.375.375 0 11-.75 0 .375.375 0 01.75 0z'/%3E%3C/svg%3E") center/contain no-repeat;
+    }
+    .img-placeholder span { font-size: 0.8rem; font-weight: 600; line-height: 1.4; }
+  </style>
+</head>
+<body class="antialiased">
+  <div id="site-header"></div>
+
+  <main>
+    <!-- Judul halaman -->
+    <section class="pola-islam border-b border-yayasan-100 bg-yayasan-50/70">
+      <div class="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16">
+        <p class="text-xs font-bold uppercase tracking-[0.2em] text-yayasan-600">Profil Yayasan</p>
+        <h1 class="mt-3 text-3xl font-extrabold tracking-tight text-yayasan-900 sm:text-4xl">Tentang Kami</h1>
+        <p class="mt-3 max-w-2xl text-sm leading-relaxed text-tinta/75 sm:text-base">
+          [ISI: kalimat pembuka singkat tentang yayasan]
+        </p>
+      </div>
+    </section>
+
+    <!-- Profil yayasan -->
+    <section class="mx-auto max-w-6xl px-4 py-16 sm:px-6">
+      <div class="grid items-start gap-10 lg:grid-cols-2">
+        <div>
+          <div class="img-placeholder h-64 w-full rounded-3xl sm:h-80" role="img" aria-label="[GAMBAR: Foto gedung bersama tampak depan]">
+            <span>[GAMBAR: Foto gedung bersama tampak depan]</span>
+          </div>
+        </div>
+        <div>
+          <p class="text-xs font-bold uppercase tracking-[0.2em] text-yayasan-600">Sejarah &amp; Profil</p>
+          <h2 class="mt-2 text-2xl font-extrabold text-yayasan-900 sm:text-3xl" data-teks="yayasan">[ISI: Nama Yayasan]</h2>
+          <p class="mt-4 text-sm leading-loose text-tinta/80">
+            [ISI: sejarah singkat berdirinya yayasan, latar belakang, dan tujuan didirikannya]
+          </p>
+          <p class="mt-4 text-sm leading-loose text-tinta/80">
+            Yayasan ini menjalankan dua unit pendidikan dalam satu gedung bersama:
+            <span class="font-semibold text-kuning-700" data-teks="ra">[ISI: Nama RA]</span>
+            untuk pendidikan anak usia dini setara TK, dan
+            <span class="font-semibold text-mdt-700" data-teks="mdt">[ISI: Nama MDT]</span>
+            untuk kelas agama nonformal yang melengkapi pendidikan sekolah regular.
+          </p>
+
+          <dl class="mt-7 grid gap-3 rounded-2xl border border-yayasan-100 bg-white p-5 text-sm sm:grid-cols-2">
+            <div><dt class="text-xs font-bold uppercase tracking-wide text-yayasan-600">Nama Yayasan</dt><dd class="mt-1 font-semibold text-yayasan-900" data-teks="yayasan">[ISI: Nama Yayasan]</dd></div>
+            <div><dt class="text-xs font-bold uppercase tracking-wide text-yayasan-600">Unit RA</dt><dd class="mt-1 font-semibold text-yayasan-900" data-teks="ra">[ISI: Nama RA]</dd></div>
+            <div><dt class="text-xs font-bold uppercase tracking-wide text-yayasan-600">Unit MDT</dt><dd class="mt-1 font-semibold text-yayasan-900" data-teks="mdt">[ISI: Nama MDT]</dd></div>
+            <div><dt class="text-xs font-bold uppercase tracking-wide text-yayasan-600">Alamat</dt><dd class="mt-1 font-semibold text-yayasan-900" data-teks="alamat">[ISI: alamat lengkap yayasan]</dd></div>
+            <div><dt class="text-xs font-bold uppercase tracking-wide text-yayasan-600">WhatsApp</dt><dd class="mt-1 font-semibold text-yayasan-900" data-teks="whatsapp">[ISI: nomor WhatsApp (62...)]</dd></div>
+            <div><dt class="text-xs font-bold uppercase tracking-wide text-yayasan-600">Email</dt><dd class="mt-1 break-all font-semibold text-yayasan-900" data-teks="email">[ISI: alamat email]</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visi dan Misi -->
+    <section class="bg-yayasan-50/70 py-16 sm:py-20">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="mx-auto max-w-2xl text-center">
+          <p class="text-xs font-bold uppercase tracking-[0.2em] text-yayasan-600">Arah Pendidikan</p>
+          <h2 class="mt-2 text-2xl font-extrabold text-yayasan-900 sm:text-3xl">Visi &amp; Misi</h2>
+        </div>
+
+        <div class="mt-10 grid gap-6 lg:grid-cols-2">
+          <div class="rounded-3xl border border-yayasan-200 bg-white p-7 shadow-sm sm:p-9">
+            <span class="inline-flex h-10 w-10 items-center justify-center rounded-2xl bg-yayasan-100 text-yayasan-700" aria-hidden="true">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 12l8.954-8.955c.44-.439 1.152-.439 1.591 0L21.75 12M4.5 9.75v10.125c0 .621.504 1.125 1.125 1.125H9.75v-4.875c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21h4.125c.621 0 1.125-.504 1.125-1.125V9.75M8.25 21h8.25"/></svg>
+            </span>
+            <h3 class="mt-4 text-xl font-extrabold text-yayasan-900">Visi</h3>
+            <p class="mt-3 text-sm leading-loose text-tinta/80">[ISI: visi yayasan]</p>
+          </div>
+
+          <div class="rounded-3xl border border-kuning-200 bg-white p-7 shadow-sm sm:p-9">
+            <span class="inline-flex h-10 w-10 items-center justify-center rounded-2xl bg-kuning-100 text-kuning-700" aria-hidden="true">
+              <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            </span>
+            <h3 class="mt-4 text-xl font-extrabold text-yayasan-900">Misi</h3>
+            <ol class="mt-3 list-decimal space-y-2.5 pl-5 text-sm leading-relaxed text-tinta/80">
+              <li>[ISI: poin misi 1]</li>
+              <li>[ISI: poin misi 2]</li>
+              <li>[ISI: poin misi 3]</li>
+              <li>[ISI: poin misi 4]</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pengurus -->
+    <section class="mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-20">
+      <div class="mx-auto max-w-2xl text-center">
+        <p class="text-xs font-bold uppercase tracking-[0.2em] text-yayasan-600">Pengurus</p>
+        <h2 class="mt-2 text-2xl font-extrabold text-yayasan-900 sm:text-3xl">Pengurus Yayasan</h2>
+        <p class="mt-3 text-sm text-tinta/70">[ISI: keterangan singkat mengenai pengurus yayasan]</p>
+      </div>
+
+      <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <article class="overflow-hidden rounded-2xl border border-yayasan-100 bg-white text-center shadow-sm">
+          <div class="img-placeholder h-48 border-0 border-b-2 border-dashed" role="img" aria-label="[GAMBAR: Foto pengurus 1]"><span>[GAMBAR: Foto pengurus 1]</span></div>
+          <div class="p-4"><h3 class="text-sm font-bold text-yayasan-900">[ISI: Nama pengurus 1]</h3><p class="mt-1 text-xs text-yayasan-600">[ISI: jabatan pengurus 1]</p></div>
+        </article>
+        <article class="overflow-hidden rounded-2xl border border-yayasan-100 bg-white text-center shadow-sm">
+          <div class="img-placeholder h-48 border-0 border-b-2 border-dashed" role="img" aria-label="[GAMBAR: Foto pengurus 2]"><span>[GAMBAR: Foto pengurus 2]</span></div>
+          <div class="p-4"><h3 class="text-sm font-bold text-yayasan-900">[ISI: Nama pengurus 2]</h3><p class="mt-1 text-xs text-yayasan-600">[ISI: jabatan pengurus 2]</p></div>
+        </article>
+        <article class="overflow-hidden rounded-2xl border border-yayasan-100 bg-white text-center shadow-sm">
+          <div class="img-placeholder h-48 border-0 border-b-2 border-dashed" role="img" aria-label="[GAMBAR: Foto pengurus 3]"><span>[GAMBAR: Foto pengurus 3]</span></div>
+          <div class="p-4"><h3 class="text-sm font-bold text-yayasan-900">[ISI: Nama pengurus 3]</h3><p class="mt-1 text-xs text-yayasan-600">[ISI: jabatan pengurus 3]</p></div>
+        </article>
+        <article class="overflow-hidden rounded-2xl border border-yayasan-100 bg-white text-center shadow-sm">
+          <div class="img-placeholder h-48 border-0 border-b-2 border-dashed" role="img" aria-label="[GAMBAR: Foto pengurus 4]"><span>[GAMBAR: Foto pengurus 4]</span></div>
+          <div class="p-4"><h3 class="text-sm font-bold text-yayasan-900">[ISI: Nama pengurus 4]</h3><p class="mt-1 text-xs text-yayasan-600">[ISI: jabatan pengurus 4]</p></div>
+        </article>
+      </div>
+
+      <div class="mt-10 text-center">
+        <a href="pendaftaran.html" class="inline-flex items-center justify-center rounded-xl bg-yayasan-700 px-6 py-3 text-sm font-bold text-white transition hover:bg-yayasan-800">Lihat Informasi Pendaftaran &rarr;</a>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="js/layout.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

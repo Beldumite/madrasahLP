@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="[ISI: deskripsi singkat kontak yayasan]">
+  <title>Kontak | [ISI: Nama Yayasan]</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            yayasan: { 50:'#f0f9f4',100:'#dcf1e5',200:'#bbe3cd',300:'#8dcfaf',400:'#55b68c',500:'#2f9a70',600:'#1e7b59',700:'#196248',800:'#17503c',900:'#134232',950:'#0d2e22' },
+            kuning: { 50:'#fffbeb',100:'#fef3c7',200:'#fde68a',300:'#fcd34d',400:'#fbbf24',500:'#eab308',600:'#ca8a04',700:'#a16207' },
+            mdt: { 50:'#f0fdfa',100:'#ccfbf1',200:'#99f6e4',300:'#5eead4',400:'#2dd4bf',500:'#14b8a6',600:'#0d9488',700:'#0f766e',800:'#115e59' },
+            krem: '#fffdf7',
+            tinta: '#1c352b'
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            arab: ['Amiri', 'serif']
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { background-color: #fffdf7; color: #1c352b; font-family: "Plus Jakarta Sans", system-ui, sans-serif; }
+    .pola-islam { background-image: radial-gradient(rgba(30, 123, 89, 0.11) 1px, transparent 1px); background-size: 22px 22px; }
+    .img-placeholder, .peta-placeholder {
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      gap: 0.5rem; text-align: center; padding: 1rem;
+      border: 2px dashed #8dcfaf; color: #196248;
+    }
+    .img-placeholder { background: linear-gradient(135deg, #f0f9f4, #fffbeb); }
+    .peta-placeholder { background: repeating-linear-gradient(45deg, #f0f9f4, #f0f9f4 12px, #e8f5ec 12px, #e8f5ec 24px); }
+    .img-placeholder::before, .peta-placeholder::before {
+      content: ""; width: 34px; height: 34px; opacity: 0.6;
+      background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%23196248' stroke-width='1.5'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' d='M15 10.5a3 3 0 11-6 0 3 3 0 016 0z'/%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' d='M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z'/%3E%3C/svg%3E") center/contain no-repeat;
+    }
+    .img-placeholder span, .peta-placeholder span { font-size: 0.8rem; font-weight: 600; line-height: 1.4; }
+  </style>
+</head>
+<body class="antialiased">
+  <div id="site-header"></div>
+
+  <main>
+    <!-- Judul halaman -->
+    <section class="pola-islam border-b border-yayasan-100 bg-yayasan-50/70">
+      <div class="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16">
+        <p class="text-xs font-bold uppercase tracking-[0.2em] text-yayasan-600">Hubungi Kami</p>
+        <h1 class="mt-3 text-3xl font-extrabold tracking-tight text-yayasan-900 sm:text-4xl">Kontak &amp; Lokasi</h1>
+        <p class="mt-3 max-w-2xl text-sm leading-relaxed text-tinta/75 sm:text-base">
+          Kami dengan senang hati menyambut pertanyaan orang tua dan wali murid.
+          [ISI: keterangan singkat kontak yayasan]
+        </p>
+      </div>
+    </section>
+
+    <!-- Kartu kontak -->
+    <section class="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16">
+      <div class="grid gap-5 sm:grid-cols-2">
+        <div class="rounded-2xl border border-yayasan-100 bg-white p-6 shadow-sm">
+          <span class="flex h-10 w-10 items-center justify-center rounded-xl bg-yayasan-100 text-yayasan-700" aria-hidden="true">
+            <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/></svg>
+          </span>
+          <h2 class="mt-4 text-base font-extrabold text-yayasan-900">Alamat</h2>
+          <p class="mt-2 text-sm leading-relaxed text-tinta/75" data-teks="alamat">[ISI: alamat lengkap yayasan]</p>
+        </div>
+
+        <div class="rounded-2xl border border-yayasan-100 bg-white p-6 shadow-sm">
+          <span class="flex h-10 w-10 items-center justify-center rounded-xl bg-kuning-100 text-kuning-700" aria-hidden="true">
+            <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg>
+          </span>
+          <h2 class="mt-4 text-base font-extrabold text-yayasan-900">WhatsApp</h2>
+          <p class="mt-2 text-sm text-tinta/75" data-teks="whatsapp">[ISI: nomor WhatsApp (62...)]</p>
+          <a href="#" data-wa data-pesan="Assalamu'alaikum, saya ingin bertanya tentang yayasan." class="mt-3 inline-flex text-sm font-bold text-yayasan-700 underline underline-offset-4 hover:text-yayasan-900">Chat via WhatsApp &rarr;</a>
+        </div>
+
+        <div class="rounded-2xl border border-yayasan-100 bg-white p-6 shadow-sm">
+          <span class="flex h-10 w-10 items-center justify-center rounded-xl bg-mdt-100 text-mdt-700" aria-hidden="true">
+            <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75"/></svg>
+          </span>
+          <h2 class="mt-4 text-base font-extrabold text-yayasan-900">Email</h2>
+          <p class="mt-2 break-all text-sm text-tinta/75" data-teks="email">[ISI: alamat email]</p>
+        </div>
+
+        <div class="rounded-2xl border border-yayasan-100 bg-white p-6 shadow-sm">
+          <span class="flex h-10 w-10 items-center justify-center rounded-xl bg-yayasan-100 text-yayasan-700" aria-hidden="true">
+            <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          </span>
+          <h2 class="mt-4 text-base font-extrabold text-yayasan-900">Jam Operasional</h2>
+          <p class="mt-2 text-sm leading-relaxed text-tinta/75">[ISI: hari dan jam operasional kantor/yayasan]</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Peta -->
+    <section class="mx-auto max-w-6xl px-4 pb-16 sm:px-6">
+      <div class="overflow-hidden rounded-3xl border border-yayasan-100 bg-white p-4 shadow-sm sm:p-6">
+        <h2 class="text-lg font-extrabold text-yayasan-900">Lokasi Yayasan</h2>
+        <p class="mt-1 text-sm text-tinta/70" data-teks="alamat">[ISI: alamat lengkap yayasan]</p>
+
+        <!-- Untuk memasang peta asli: ganti blok di bawah dengan <iframe> Google Maps -->
+        <div class="peta-placeholder mt-5 min-h-[280px] rounded-2xl sm:min-h-[360px]" role="img" aria-label="[PETA: Lokasi yayasan]">
+          <span>[PETA: Lokasi yayasan]</span>
+          <span class="text-xs font-normal text-yayasan-700/75">[ISI: petunjuk arah atau patokan lokasi]</span>
+        </div>
+      </div>
+
+      <div class="mt-8 text-center">
+        <a href="#" data-wa data-pesan="Assalamu'alaikum, saya ingin bertanya atau membuat janji untuk berkunjung." class="inline-flex items-center justify-center rounded-xl bg-yayasan-700 px-6 py-3 text-sm font-bold text-white transition hover:bg-yayasan-800">Hubungi Kami via WhatsApp</a>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="js/layout.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
