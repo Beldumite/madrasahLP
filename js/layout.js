@@ -4,16 +4,16 @@
  * Supaya tampil di semua halaman tanpa fetch(), file ini dipanggil
  * langsung dengan <script src="js/layout.js"></script> di tiap halaman.
  *
- * CARA PAKAI: ganti semua teks [ISI: ...] di bawah dengan data yang benar.
  */
 
 const SITE = {
-  yayasan: "[ISI: Nama Yayasan]",
-  ra: "[ISI: Nama RA]",
-  mdt: "[ISI: Nama MDT]",
-  alamat: "[ISI: alamat lengkap yayasan]",
-  whatsapp: "[ISI: nomor WhatsApp (62...)]",
-  email: "[ISI: alamat email]"
+  yayasan: "Yayasan Al-Amsyiriyah",
+  ra: "RA. Al-Amsyiriyah",
+  mdt: "MDT. Al-Amsyiriyah",
+  alamat: "Jl. Lap. Pors I No.37 5, RT.4/RW.4, Serdang, Kec. Kemayoran, Kota Jakarta Pusat, Daerah Khusus Ibukota Jakarta 10650",
+  alamatpendek: "Jl. Lap. Pors I No.37",
+  whatsapp: "+62 812-8864-4491",
+  email: "alamsyiriyahofficial@gmail.com" 
 };
 
 const NAV = [
@@ -76,7 +76,7 @@ function buatHeader() {
       '<div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-2 px-4 py-2 sm:px-6">' +
         '<span class="flex items-center gap-2">' +
           '<svg class="h-3.5 w-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/></svg>' +
-          '<span data-teks="alamat">' + SITE.alamat + "</span>" +
+          '<span data-teks="alamatpendek">' + SITE.alamat + "</span>" +
         "</span>" +
         '<span class="flex items-center gap-3">' +
           '<a href="#" data-wa class="underline-offset-2 hover:underline"><span data-teks="whatsapp">' + SITE.whatsapp + "</span></a>" +
@@ -89,12 +89,15 @@ function buatHeader() {
     '<header class="sticky top-0 z-40 border-b border-yayasan-100 bg-krem/95 backdrop-blur">' +
       '<div class="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-3 sm:px-6">' +
         '<a href="index.html" class="flex items-center gap-3">' +
+        // Logo
           '<span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-yayasan-700 text-kuning-300 shadow-sm" aria-hidden="true">' +
-            '<svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3l2.6 5.4 5.9.8-4.3 4.1 1 5.9-5.2-2.8-5.2 2.8 1-5.9-4.3-4.1 5.9-.8L12 3z"/></svg>' +
+            '<img src="/images/logo.jpg" alt="" class="h-full w-full object-cover rounded-2xl" />' +
+            //'<svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3l2.6 5.4 5.9.8-4.3 4.1 1 5.9-5.2-2.8-5.2 2.8 1-5.9-4.3-4.1 5.9-.8L12 3z"/></svg>' +
           "</span>" +
+        //
           '<span class="leading-tight">' +
             '<span class="block text-sm font-bold text-yayasan-900 sm:text-base" data-teks="yayasan">' + SITE.yayasan + "</span>" +
-            '<span class="block text-[11px] font-medium tracking-wide text-yayasan-600">RA &amp; MDT &middot; Satu Gedung</span>' +
+            '<span class="block text-[11px] font-medium tracking-wide text-yayasan-600">RA &amp; MDT</span>' +
           "</span>" +
         "</a>" +
 
